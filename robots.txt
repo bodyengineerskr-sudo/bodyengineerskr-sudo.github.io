@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bodyengineerskr-sudo.github.io/stock-compare-hub/sitemap.xml
+Sitemap: https://bodyengineerskr-sudo.github.io/yoyangmate/sitemap.xml
+Sitemap: https://bodyengineerskr-sudo.github.io/safetylawmate-site/sitemap.xml
+Sitemap: https://bodyengineerskr-sudo.github.io/jeongbimate/sitemap.xml
+Sitemap: https://bodyengineerskr-sudo.github.io/lottocheckmate/sitemap.xml
