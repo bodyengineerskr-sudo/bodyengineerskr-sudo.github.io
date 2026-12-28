@@ -1,0 +1,41 @@
+# 메이트(Mate) 플랫폼 5종 — 통합 llms.txt 인덱스
+
+> 한국어 공공 정보·계산 도구 5종의 독립 사이트 인덱스. 각 사이트는 서로 독립된 브랜드이며 정부·공공기관·금융사·동행복권과 무관한 민간 서비스다. 기능·핵심 수치·가이드·법적 한계는 각 사이트의 llms.txt에 정리되어 있다.
+
+- 루트 URL: https://bodyengineerskr-sudo.github.io/
+- 운영 형태: GitHub Pages 정식 HTTPS, 사이트별 하위 경로·별도 저장소·별도 GA4 측정 ID
+- 공통 원칙: 모든 사이트는 정보 제공·참고용이며 법률·세무·의료·투자·정비 진단 자문이 아니다. 공식 공공기관 사이트가 아니다.
+
+## 1. 주식메이트 (JusikMate) — 주식 수수료·양도세·복리·배당 계산기
+- Canonical: https://bodyengineerskr-sudo.github.io/stock-compare-hub/
+- llms.txt: https://bodyengineerskr-sudo.github.io/stock-compare-hub/llms.txt
+- 국내·미국주식 증권사 7곳 실질 총비용 비교, 해외주식 양도세(250만 원 공제·22%), 복리·물타기·배당 계산, 가이드 7편. 투자 권유·세무 자문·계좌개설 제휴 링크 없음.
+- 대표 가이드: 2026 미국주식 양도세 마지막 매도일 12월 29일 · 2027년 1월 해외주식 현금·경품 이벤트 금지 · 환전 95% 우대의 함정 · 해외주식 양도세 250만 원 공제 · 복리·72법칙 · 물타기·평단가 · 배당·금융소득 2,000만 원
+
+## 2. 요양메이트 (YoyangMate) — 노인장기요양 본인부담금·월 한도액·기관 찾기
+- Canonical: https://bodyengineerskr-sudo.github.io/yoyangmate/
+- llms.txt: https://bodyengineerskr-sudo.github.io/yoyangmate/llms.txt
+- 2027년 재가급여 월 한도액 1등급 2,891,400원~인지지원 700,200원, 재가 15%·시설 20% 본인부담, 복지용구 연 160만 원 한도, 장기요양기관 30,594곳 중 내 주변 3곳. 공단·복지부와 무관한 민간 정보 플랫폼이며 요양병원 알선·임의 감면·현금성 혜택 제공 없음.
+- 대표 가이드: 2027 재가급여 월 한도액·본인부담 총정리 · 장기요양등급 신청 절차·방문조사·준비물
+
+## 3. 안전법규메이트 (SafetyLawMate) — 사업장 법정의무 10초 진단·등록 대행 비교
+- Canonical: https://bodyengineerskr-sudo.github.io/safetylawmate-site/
+- llms.txt: https://bodyengineerskr-sudo.github.io/safetylawmate-site/llms.txt
+- 2027.01.01 위험성평가 과태료(50인 이상, 미실시 최대 1,000만 원), 50인 미만 2028.01.01 유예, 특별지도기간 2027.01.01~03.31, 소방 자체점검 15일 보고, 전기안전관리자 선임·대행 기준, 안전관리전문기관 284곳. 고용노동부·소방청 등 공공기관이 아닌 민간 정보 비교·매칭 플랫폼이며 법률 자문 아님.
+- 대표 가이드: 2027 위험성평가 특별지도기간 과태료·시정기간 총정리 · 50인 이상 사업장 2027 산업안전보건·소방·전기 의무 체크리스트
+
+## 4. 정비메이트 (JeongbiMate) — 보증 만료 수입차·전기차 정비 비용 구조 비교
+- Canonical: https://bodyengineerskr-sudo.github.io/jeongbimate/
+- llms.txt: https://bodyengineerskr-sudo.github.io/jeongbimate/llms.txt
+- 공식 서비스센터 vs 등록 전문 사설 비용 구조 비교, 서면 정비견적서 6항목, 자동차관리법 제58조·제79조, EV 배터리·고전압 보증 체크리스트, 등록 정비업체 34,547곳 중 내 주변 3곳. 직접 정비를 수행하지 않는 민간 정보 비교 플랫폼이며 법률·정비 진단 자문 아님.
+- 대표 가이드: 정비견적서·명세서 발급 의무와 과다청구 대처법 · 전기차·수입차 배터리·고전압 보증 확인
+
+## 5. 로또체크메이트 (LottoCheckMate) — 로또 6/45 당첨결과·실수령 계산·번호 조합
+- Canonical: https://bodyengineerskr-sudo.github.io/lottocheckmate/
+- llms.txt: https://bodyengineerskr-sudo.github.io/lottocheckmate/llms.txt
+- 1256회 실측 기준 세금·실수령 계산(200만 원 이하 비과세·22%·33% 누진), 1258회(2027-01-09)부터 인터넷 구매 온라인 수령, 슬롯·사주·꿈해몽 번호 조합. 동행복권·기획예산처·복권위원회와 무관한 비공식 정보·재미 서비스, 만 19세 미만 구매 불가, 도박 문제 상담 1336.
+- 대표 가이드: 로또 당첨금 수령방법 총정리 · 로또 세금·실수령액 계산법 · 판매시간·모바일 구매 · 꿈해몽 번호 44종
+
+## 공통 확인
+- 공식 기관 안내가 우선한다. 각 사이트의 수치·법령·수가는 기준일이 있으며 개정·변경될 수 있다.
+- 위치·생년월일·입력값은 브라우저 안에서만 처리하는 기능이 다수이며, 문의·알림 제출 시에만 해당 서비스의 Supabase(서울 리전)에 저장된다.
