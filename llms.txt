@@ -2,39 +2,50 @@
 
 > 한국어 공공 정보·계산 도구 5종의 독립 사이트 인덱스. 각 사이트는 서로 독립된 브랜드이며 정부·공공기관·금융사·동행복권과 무관한 민간 서비스다. 기능·핵심 수치·가이드·법적 한계는 각 사이트의 llms.txt에 정리되어 있다.
 
-- 루트 URL: https://bodyengineerskr-sudo.github.io/
-- 운영 형태: GitHub Pages 정식 HTTPS, 사이트별 하위 경로·별도 저장소·별도 GA4 측정 ID
+- [메이트 플랫폼 루트](https://bodyengineerskr-sudo.github.io/): 5개 사이트가 하위 경로로 운영되는 GitHub Pages 루트 (정식 HTTPS · 사이트별 별도 GA4 측정 ID)
 - 공통 원칙: 모든 사이트는 정보 제공·참고용이며 법률·세무·의료·투자·정비 진단 자문이 아니다. 공식 공공기관 사이트가 아니다.
 
 ## 1. 주식메이트 (JusikMate) — 주식 수수료·양도세·복리·배당 계산기
-- Canonical: https://bodyengineerskr-sudo.github.io/stock-compare-hub/
-- llms.txt: https://bodyengineerskr-sudo.github.io/stock-compare-hub/llms.txt
+- [주식메이트 홈](https://bodyengineerskr-sudo.github.io/stock-compare-hub/): 국내·미국주식 증권사 7곳 실질 총비용·해외주식 양도세·복리·물타기·배당 계산기
+- [주식메이트 llms.txt](https://bodyengineerskr-sudo.github.io/stock-compare-hub/llms.txt): 기능·핵심 수치·가이드 7편·법적 한계 상세 인덱스
 - 국내·미국주식 증권사 7곳 실질 총비용 비교, 해외주식 양도세(250만 원 공제·22%), 복리·물타기·배당 계산, 가이드 7편. 투자 권유·세무 자문·계좌개설 제휴 링크 없음.
-- 대표 가이드: 2026 미국주식 양도세 마지막 매도일 12월 29일 · 2027년 1월 해외주식 현금·경품 이벤트 금지 · 환전 95% 우대의 함정 · 해외주식 양도세 250만 원 공제 · 복리·72법칙 · 물타기·평단가 · 배당·금융소득 2,000만 원
+- [2026 미국주식 양도세 마지막 매도일 12월 29일](https://bodyengineerskr-sudo.github.io/stock-compare-hub/guides/2026-us-stock-tax-deadline-dec29.html): 미국 현지 12/29·한국시간 12/30 오전 6시(토스 9:50) 매도 마감과 250만 원 공제·22%
+- [2027년 1월 해외주식 현금·경품 이벤트 금지](https://bodyengineerskr-sudo.github.io/stock-compare-hub/guides/2027-overseas-stock-event-ban.html): 2027-01-01부터 현금·경품 이벤트 금지, 매매·환전 수수료 할인은 계속 허용
+- [환전 95% 우대의 함정](https://bodyengineerskr-sudo.github.io/stock-compare-hub/guides/fx-95-percent-discount-trap.html): 기본 스프레드의 95% 할인이라는 뜻과 실제 환전 부담 비교
+- [해외주식 양도소득세 250만 원 공제·손익통산](https://bodyengineerskr-sudo.github.io/stock-compare-hub/guides/us-stock-capital-gains-tax-250.html): 연간 실현손익 통산과 22% 세율 계산
+- [복리 계산기·72법칙·물가상승률 실질가치](https://bodyengineerskr-sudo.github.io/stock-compare-hub/guides/compound-rule-72-real-value.html): 복리·적립식 운용과 물가 반영 실질가치
+- [물타기 계산기·평단가·실질 본전가](https://bodyengineerskr-sudo.github.io/stock-compare-hub/guides/averaging-down-breakeven-math.html): 추가 매수 시 평균단가와 수수료·세금 반영 본전가
+- [배당금 계산기·배당소득세·금융소득 2,000만 원 경계선](https://bodyengineerskr-sudo.github.io/stock-compare-hub/guides/dividend-tax-20m-health-insurance.html): 국내·미국 배당 원천징수와 금융소득종합과세 경계
 
 ## 2. 요양메이트 (YoyangMate) — 노인장기요양 본인부담금·월 한도액·기관 찾기
-- Canonical: https://bodyengineerskr-sudo.github.io/yoyangmate/
-- llms.txt: https://bodyengineerskr-sudo.github.io/yoyangmate/llms.txt
+- [요양메이트 홈](https://bodyengineerskr-sudo.github.io/yoyangmate/): 2027 재가급여 월 한도액·본인부담 계산기와 내 주변 장기요양기관 3곳
+- [요양메이트 llms.txt](https://bodyengineerskr-sudo.github.io/yoyangmate/llms.txt): 2026·2027 수가·본인부담·복지용구·가이드 상세 인덱스
 - 2027년 재가급여 월 한도액 1등급 2,891,400원~인지지원 700,200원, 재가 15%·시설 20% 본인부담, 복지용구 연 160만 원 한도, 장기요양기관 30,594곳 중 내 주변 3곳. 공단·복지부와 무관한 민간 정보 플랫폼이며 요양병원 알선·임의 감면·현금성 혜택 제공 없음.
-- 대표 가이드: 2027 재가급여 월 한도액·본인부담 총정리 · 장기요양등급 신청 절차·방문조사·준비물
+- [2027 재가급여 월 한도액·본인부담 총정리](https://bodyengineerskr-sudo.github.io/yoyangmate/guides/2027-ltc-grade-monthly-limit.html): 1~5등급·인지지원 한도액과 본인부담률·감경 계산
+- [장기요양등급 신청 절차·방문조사·준비물](https://bodyengineerskr-sudo.github.io/yoyangmate/guides/ltc-grade-application-steps.html): 등급 신청 절차와 방문조사 준비물·기관 선택
 
 ## 3. 안전법규메이트 (SafetyLawMate) — 사업장 법정의무 10초 진단·등록 대행 비교
-- Canonical: https://bodyengineerskr-sudo.github.io/safetylawmate-site/
-- llms.txt: https://bodyengineerskr-sudo.github.io/safetylawmate-site/llms.txt
+- [안전법규메이트 홈](https://bodyengineerskr-sudo.github.io/safetylawmate-site/): 2027 위험성평가 과태료·소방 15일 보고·전기안전관리 대행 10초 통합진단
+- [안전법규메이트 llms.txt](https://bodyengineerskr-sudo.github.io/safetylawmate-site/llms.txt): 법정의무·과태료·대행 기준·가이드 상세 인덱스
 - 2027.01.01 위험성평가 과태료(50인 이상, 미실시 최대 1,000만 원), 50인 미만 2028.01.01 유예, 특별지도기간 2027.01.01~03.31, 소방 자체점검 15일 보고, 전기안전관리자 선임·대행 기준, 안전관리전문기관 284곳. 고용노동부·소방청 등 공공기관이 아닌 민간 정보 비교·매칭 플랫폼이며 법률 자문 아님.
-- 대표 가이드: 2027 위험성평가 특별지도기간 과태료·시정기간 총정리 · 50인 이상 사업장 2027 산업안전보건·소방·전기 의무 체크리스트
+- [2027 위험성평가 특별지도기간 과태료·시정기간 총정리](https://bodyengineerskr-sudo.github.io/safetylawmate-site/guides/2027-risk-assessment-special-guidance.html): 시정기간 원칙·즉시 과태료 예외·항목별 과태료
+- [50인 이상 사업장 2027 산업안전보건·소방·전기 의무 체크리스트](https://bodyengineerskr-sudo.github.io/safetylawmate-site/guides/50-workers-safety-checklist.html): 산업안전보건·소방·전기 통합 체크리스트 12항목
 
 ## 4. 정비메이트 (JeongbiMate) — 보증 만료 수입차·전기차 정비 비용 구조 비교
-- Canonical: https://bodyengineerskr-sudo.github.io/jeongbimate/
-- llms.txt: https://bodyengineerskr-sudo.github.io/jeongbimate/llms.txt
+- [정비메이트 홈](https://bodyengineerskr-sudo.github.io/jeongbimate/): 공식 센터 vs 등록 전문 사설 수리비 구조 비교와 내 주변 등록 정비소 3곳
+- [정비메이트 llms.txt](https://bodyengineerskr-sudo.github.io/jeongbimate/llms.txt): 정비견적서·배터리 보증·고전압 체크리스트 상세 인덱스
 - 공식 서비스센터 vs 등록 전문 사설 비용 구조 비교, 서면 정비견적서 6항목, 자동차관리법 제58조·제79조, EV 배터리·고전압 보증 체크리스트, 등록 정비업체 34,547곳 중 내 주변 3곳. 직접 정비를 수행하지 않는 민간 정보 비교 플랫폼이며 법률·정비 진단 자문 아님.
-- 대표 가이드: 정비견적서·명세서 발급 의무와 과다청구 대처법 · 전기차·수입차 배터리·고전압 보증 확인
+- [정비견적서·명세서 발급 의무와 과다청구 대처법](https://bodyengineerskr-sudo.github.io/jeongbimate/guides/repair-estimate-statement-rights.html): 자동차관리법 제58조·시행규칙 제134조, 무상점검 90·60·30일, 대처 5단계
+- [전기차·수입차 배터리·고전압 보증 확인](https://bodyengineerskr-sudo.github.io/jeongbimate/guides/ev-high-voltage-warranty-guide.html): 배터리 보증 10년/20만 km·용량 70%, 리콜 조회, 고전압 사전 확인 5가지
 
 ## 5. 로또체크메이트 (LottoCheckMate) — 로또 6/45 당첨결과·실수령 계산·번호 조합
-- Canonical: https://bodyengineerskr-sudo.github.io/lottocheckmate/
-- llms.txt: https://bodyengineerskr-sudo.github.io/lottocheckmate/llms.txt
+- [로또체크메이트 홈](https://bodyengineerskr-sudo.github.io/lottocheckmate/): 최근 10회 당첨번호·세금 실수령 계산·슬롯·사주 오행·꿈해몽 번호 조합
+- [로또체크메이트 llms.txt](https://bodyengineerskr-sudo.github.io/lottocheckmate/llms.txt): 당첨금·세금·수령처·지급기한·가이드 상세 인덱스
 - 1256회 실측 기준 세금·실수령 계산(200만 원 이하 비과세·22%·33% 누진), 1258회(2027-01-09)부터 인터넷 구매 온라인 수령, 슬롯·사주·꿈해몽 번호 조합. 동행복권·기획예산처·복권위원회와 무관한 비공식 정보·재미 서비스, 만 19세 미만 구매 불가, 도박 문제 상담 1336.
-- 대표 가이드: 로또 당첨금 수령방법 총정리 · 로또 세금·실수령액 계산법 · 판매시간·모바일 구매 · 꿈해몽 번호 44종
+- [로또 당첨금 수령방법 총정리](https://bodyengineerskr-sudo.github.io/lottocheckmate/guides/lotto-winning-claim-guide.html): 등수별 수령처·온라인 수령·NH농협 본점·지급기한 1년
+- [로또 세금·실수령액 계산법](https://bodyengineerskr-sudo.github.io/lottocheckmate/guides/lotto-tax-calculator-guide.html): 200만 원 비과세·22%/33% 누진·증여 공제
+- [로또 판매시간·모바일 구매 총정리](https://bodyengineerskr-sudo.github.io/lottocheckmate/guides/lotto-buy-time-mobile-guide.html): 토요일 20:00 마감·20:35 추첨·모바일 웹 구매 조건
+- [로또 꿈해몽 번호 44종](https://bodyengineerskr-sudo.github.io/lottocheckmate/guides/lotto-dream-numbers-guide.html): 돼지꿈·똥꿈·조상꿈 등 꿈해몽 번호 해설(재미·참고용)
 
 ## 공통 확인
 - 공식 기관 안내가 우선한다. 각 사이트의 수치·법령·수가는 기준일이 있으며 개정·변경될 수 있다.
